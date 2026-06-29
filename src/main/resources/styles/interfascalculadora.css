@@ -1,0 +1,127 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+}
+.root {
+    -fx-background-color: #F1EFE8;
+    -fx-font-family: "Segoe UI";
+}
+ 
+.header {
+    -fx-background-color: #185FA5;
+    -fx-background-radius: 0 0 20 20;
+}
+ 
+.titulo {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 3px;
+}
+ 
+.subtitulo {
+    -fx-text-fill: #B5D4F4;
+    -fx-font-size: 11px;
+    -fx-letter-spacing: 3px;
+}
+ 
+.label-campo {
+    -fx-text-fill: #0C447C;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 1px;
+}
+ 
+.campo {
+    -fx-background-color: #E6F1FB;
+    -fx-border-color: #185FA5;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #042C53;
+    -fx-font-size: 16px;
+    -fx-padding: 0 14px;
+}
+ 
+.campo:focused {
+    -fx-border-color: #0C447C;
+    -fx-border-width: 2px;
+    -fx-background-color: #ffffff;
+}
+ 
+/* SUMAR - azul */
+.btn-sumar {
+    -fx-background-color: #185FA5;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+.btn-sumar:hover { -fx-background-color: #0C447C; }
+.btn-sumar:pressed { -fx-scale-x: 0.96; -fx-scale-y: 0.96; }
+ 
+/* RESTAR - rojo */
+.btn-restar {
+    -fx-background-color: #C0392B;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+.btn-restar:hover { -fx-background-color: #922B21; }
+.btn-restar:pressed { -fx-scale-x: 0.96; -fx-scale-y: 0.96; }
+ 
+/* MULTIPLICAR - verde */
+.btn-multi {
+    -fx-background-color: #1E8449;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+.btn-multi:hover { -fx-background-color: #145A32; }
+.btn-multi:pressed { -fx-scale-x: 0.96; -fx-scale-y: 0.96; }
+ 
+/* DIVIDIR - naranja */
+.btn-dividir {
+    -fx-background-color: #D35400;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+.btn-dividir:hover { -fx-background-color: #A04000; }
+.btn-dividir:pressed { -fx-scale-x: 0.96; -fx-scale-y: 0.96; }
+ 
+/* RESULTADO */
+.caja-resultado {
+    -fx-background-color: #EAF3DE;
+    -fx-border-color: #3B6D11;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+}
+ 
+.label-resultado {
+    -fx-text-fill: #3B6D11;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 2px;
+}
+ 
+.numero-resultado {
+    -fx-text-fill: #173404;
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+}
+ 
+.footer {
+    -fx-text-fill: #888780;
+    -fx-font-size: 11px;
+}
